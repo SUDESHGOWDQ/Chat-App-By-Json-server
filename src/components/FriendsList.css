@@ -1,0 +1,150 @@
+.friends-list {
+  max-width: 800px;
+}
+
+.friends-list h2 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+.no-friends {
+  background: white;
+  border-radius: 10px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.no-friends p {
+  margin: 10px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.no-friends p:first-child {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.friend-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border: 2px solid #e1e5e9;
+  transition: all 0.3s ease;
+}
+
+.friend-card:hover {
+  border-color: #667eea;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+}
+
+.friend-info {
+  margin-bottom: 20px;
+}
+
+.friend-info h3 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.friend-email {
+  margin: 0 0 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.friends-since {
+  margin: 0;
+  color: #999;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.friend-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.chat-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.remove-btn {
+  background: linear-gradient(135deg, #f44336, #d32f2f);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(244, 67, 54, 0.3);
+}
+
+@media (max-width: 768px) {
+  .friends-list h2 {
+    font-size: 28px;
+  }
+
+  .friends-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .friend-card {
+    padding: 20px;
+  }
+
+  .friend-info h3 {
+    font-size: 18px;
+  }
+
+  .friend-actions {
+    flex-direction: column;
+  }
+
+  .chat-btn,
+  .remove-btn {
+    width: 100%;
+  }
+}

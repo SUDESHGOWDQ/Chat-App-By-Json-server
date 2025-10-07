@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "id": "61d4",
+      "username": "sudesh",
+      "email": "sudesh@gmail.com",
+      "password": "Sudesh@123",
+      "createdAt": "2025-10-07T09:14:36.897Z"
+    },
+    {
+      "id": "bab5",
+      "username": "krithi",
+      "email": "krithi@gmail.com",
+      "password": "Krithi@123",
+      "createdAt": "2025-10-07T09:15:08.043Z"
+    }
+  ],
+  "friendRequests": [
+    {
+      "id": "eef6",
+      "senderId": "bab5",
+      "receiverId": "61d4",
+      "status": "accepted",
+      "createdAt": "2025-10-07T09:15:16.086Z"
+    },
+    {
+      "id": "89de",
+      "senderId": "61d4",
+      "receiverId": "bab5",
+      "status": "accepted",
+      "createdAt": "2025-10-07T09:15:43.761Z"
+    },
+    {
+      "id": "5c73",
+      "senderId": "bab5",
+      "receiverId": "61d4",
+      "status": "accepted",
+      "createdAt": "2025-10-07T09:19:33.634Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "2203",
+      "senderId": "bab5",
+      "receiverId": "61d4",
+      "message": "Hello",
+      "timestamp": "2025-10-07T09:18:20.554Z",
+      "chatId": "61d4-bab5"
+    },
+    {
+      "id": "099f",
+      "senderId": "61d4",
+      "receiverId": "bab5",
+      "message": "Hii",
+      "timestamp": "2025-10-07T09:18:28.390Z",
+      "chatId": "61d4-bab5"
+    }
+  ],
+  "friendships": [
+    {
+      "id": "dd5c",
+      "userId1": "bab5",
+      "userId2": "61d4",
+      "createdAt": "2025-10-07T09:19:39.690Z"
+    }
+  ]
+}
